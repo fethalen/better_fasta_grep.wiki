@@ -30,7 +30,29 @@ Grep (for example, [GNU Grep](https://www.gnu.org/software/grep/)) is an amazing
 `bfg` is provided as a single, self-contained Python script, to make it easy to
 run and install.
 
-## 2.1 Running the script
+## 2.1 Installing via pip
+
+The easiest way to install this program is through `pip`:
+
+```bash
+pip install better_fasta_grep
+```
+
+To upgrade to a newer version, provide the flag `--upgrade` like so:
+
+```bash
+pip install better_fasta_grep --upgrade
+```
+
+To remove this program, simply run the following in your command-line:
+
+```bash
+pip install better_fasta_grep
+```
+
+## 2.2 Installing from source
+
+### 2.2.1 Running the script
 
 Download the script onto your computer by clicking the 'Download' button on
 this page, or use `git` to copy the `bfg` project into your current directory:
@@ -46,7 +68,7 @@ directory. `bfg` can now be run by typing the following command.
 ./bfg --help
 ```
 
-## 2.2 Adding `bfg` to your path
+### 2.2.2 Adding `bfg` to your path
 
 If you see yourself using this tool frequently, then you can add it to your
 path, so that you can reference it from any working directory. First, put the
@@ -65,7 +87,7 @@ Now, I can run `bfg` like this:
 bfg --help
 ```
 
-## 2.3 Troubleshooting the installation
+### 2.2.3 Troubleshooting the installation
 
 If you are having trouble running the script, try launching `bfg` with a newer Python interpreter:
 
